@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "cards": [
     {
-      "code": "0C",
-      "value": "10",
-      "suit": "CLUBS",
-      "image": "https://deckofcardsapi.com/static/img/0C.png"
-    },
-    {
-      "code": "4H",
-      "value": "4",
-      "suit": "HEARTS",
-      "image": "https://deckofcardsapi.com/static/img/4H.png"
-    },
-    {
-      "code": "AD",
-      "value": "ACE",
-      "suit": "DIAMONDS",
-      "image": "https://deckofcardsapi.com/static/img/aceDiamonds.png"
-    },
-    {
-      "code": "0S",
-      "value": "10",
+      "code": "6S",
+      "value": "6",
       "suit": "SPADES",
-      "image": "https://deckofcardsapi.com/static/img/0S.png"
+      "image": "https://deckofcardsapi.com/static/img/6S.png"
     },
     {
-      "code": "5D",
-      "value": "5",
+      "code": "AC",
+      "value": "ACE",
+      "suit": "CLUBS",
+      "image": "https://deckofcardsapi.com/static/img/AC.png"
+    },
+    {
+      "code": "7D",
+      "value": "7",
       "suit": "DIAMONDS",
-      "image": "https://deckofcardsapi.com/static/img/5D.png"
+      "image": "https://deckofcardsapi.com/static/img/7D.png"
+    },
+    {
+      "code": "2C",
+      "value": "2",
+      "suit": "CLUBS",
+      "image": "https://deckofcardsapi.com/static/img/2C.png"
+    },
+    {
+      "code": "8H",
+      "value": "8",
+      "suit": "HEARTS",
+      "image": "https://deckofcardsapi.com/static/img/8H.png"
     }
   ],
-  "updated": "2026-12-01T19:27:13+09:00",
+  "updated": "2026-12-03T02:17:21+09:00",
   "all_in": 0.06
 }
