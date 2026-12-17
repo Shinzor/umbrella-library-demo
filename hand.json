@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "cards": [
     {
-      "code": "5S",
-      "value": "5",
+      "code": "4C",
+      "value": "4",
+      "suit": "CLUBS",
+      "image": "https://deckofcardsapi.com/static/img/4C.png"
+    },
+    {
+      "code": "8S",
+      "value": "8",
       "suit": "SPADES",
-      "image": "https://deckofcardsapi.com/static/img/5S.png"
+      "image": "https://deckofcardsapi.com/static/img/8S.png"
     },
     {
-      "code": "0S",
-      "value": "10",
+      "code": "7S",
+      "value": "7",
       "suit": "SPADES",
-      "image": "https://deckofcardsapi.com/static/img/0S.png"
+      "image": "https://deckofcardsapi.com/static/img/7S.png"
     },
     {
-      "code": "3D",
-      "value": "3",
-      "suit": "DIAMONDS",
-      "image": "https://deckofcardsapi.com/static/img/3D.png"
+      "code": "7C",
+      "value": "7",
+      "suit": "CLUBS",
+      "image": "https://deckofcardsapi.com/static/img/7C.png"
     },
     {
-      "code": "QH",
-      "value": "QUEEN",
-      "suit": "HEARTS",
-      "image": "https://deckofcardsapi.com/static/img/QH.png"
-    },
-    {
-      "code": "QS",
-      "value": "QUEEN",
+      "code": "AS",
+      "value": "ACE",
       "suit": "SPADES",
-      "image": "https://deckofcardsapi.com/static/img/QS.png"
+      "image": "https://deckofcardsapi.com/static/img/AS.png"
     }
   ],
-  "updated": "2026-12-16T18:42:54+09:00",
-  "all_in": 0.11
+  "updated": "2026-12-17T11:04:38+09:00",
+  "all_in": 0.08
 }
