@@ -1,18 +1,6 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "cards": [
-    {
-      "code": "QH",
-      "value": "QUEEN",
-      "suit": "HEARTS",
-      "image": "https://deckofcardsapi.com/static/img/QH.png"
-    },
-    {
-      "code": "7D",
-      "value": "7",
-      "suit": "DIAMONDS",
-      "image": "https://deckofcardsapi.com/static/img/7D.png"
-    },
     {
       "code": "6H",
       "value": "6",
@@ -20,18 +8,30 @@
       "image": "https://deckofcardsapi.com/static/img/6H.png"
     },
     {
-      "code": "KC",
-      "value": "KING",
+      "code": "2C",
+      "value": "2",
       "suit": "CLUBS",
-      "image": "https://deckofcardsapi.com/static/img/KC.png"
+      "image": "https://deckofcardsapi.com/static/img/2C.png"
     },
     {
-      "code": "7S",
-      "value": "7",
+      "code": "2S",
+      "value": "2",
       "suit": "SPADES",
-      "image": "https://deckofcardsapi.com/static/img/7S.png"
+      "image": "https://deckofcardsapi.com/static/img/2S.png"
+    },
+    {
+      "code": "JD",
+      "value": "JACK",
+      "suit": "DIAMONDS",
+      "image": "https://deckofcardsapi.com/static/img/JD.png"
+    },
+    {
+      "code": "0H",
+      "value": "10",
+      "suit": "HEARTS",
+      "image": "https://deckofcardsapi.com/static/img/0H.png"
     }
   ],
-  "updated": "2027-01-01T11:29:55+09:00",
-  "all_in": 0.06
+  "updated": "2027-01-02T11:27:37+09:00",
+  "all_in": 0.05
 }
